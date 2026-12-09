@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 3 - Tailwind CSS Layouting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gray-100 font-sans">
+
+    <!-- Navigation -->
+    <nav class="bg-red-500 text-white shadow-lg">
+        <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+
+            <h1 class="text-xl font-bold">
+                Latihan Web
+            </h1>
+
+            <ul class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm sm:text-base">
+                <li><a href="#" class="hover:underline">Home</a></li>
+                <li><a href="#" class="hover:underline">About</a></li>
+                <li><a href="#" class="hover:underline">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="mx-auto mt-6 w-full max-w-7xl px-4 sm:mt-8 sm:px-6 lg:px-8">
+        <div class="rounded-lg bg-white p-5 text-center shadow-md sm:p-8 md:p-10">
+
+            <h2 class="mb-4 text-2xl font-bold text-gray-800 sm:text-3xl lg:text-4xl">
+                Materi Pertemuan 3
+            </h2>
+
+            <p class="mx-auto max-w-2xl text-sm leading-relaxed text-gray-600 sm:text-base">
+                Belajar Layouting menggunakan Tailwind CSS dengan Grid dan Flexbox.
+            </p>
+
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="mx-auto mt-6 w-full max-w-7xl flex-1 px-4 sm:mt-8 sm:px-6 lg:px-8">
+
+        <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+
+            <!-- Card 1 -->
+            <article class="flex flex-col rounded-lg border-t-4 border-yellow-500 bg-white p-5 shadow-md sm:p-6">
+
+                <h3 class="mb-2 text-lg font-bold sm:text-xl">
+                    Flexbox
+                </h3>
+
+                <p class="flex-1 break-words text-sm leading-relaxed text-gray-600 sm:text-base">
+                    Mengatur posisi elemen dalam satu dimensi (baris atau kolom).
+                </p>
+
+                <button type="button"
+                    class="mt-5 self-start rounded bg-yellow-500 px-4 py-2 text-white transition hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2">
+                    Detail
+                </button>
+
+            </article>
+
+            <!-- Card 2 -->
+            <article class="flex flex-col rounded-lg border-t-4 border-green-500 bg-white p-5 shadow-md sm:p-6">
+
+                <h3 class="mb-2 text-lg font-bold sm:text-xl">
+                    Grid Layout
+                </h3>
+
+                <p class="flex-1 break-words text-sm leading-relaxed text-gray-600 sm:text-base">
+                    Mengatur tata letak halaman dalam dua dimensi (baris dan kolom sekaligus).
+                </p>
+
+                <button type="button"
+                    class="mt-5 self-start rounded bg-green-500 px-4 py-2 text-white transition hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-400 focus:ring-offset-2">
+                    Detail
+                </button>
+
+            </article>
+
+            <!-- Card 3 -->
+            <article class="flex flex-col rounded-lg border-t-4 border-red-500 bg-white p-5 shadow-md sm:p-6">
+
+                <h3 class="mb-2 text-lg font-bold sm:text-xl">
+                    Responsive
+                </h3>
+
+                <p class="flex-1 break-words text-sm leading-relaxed text-gray-600 sm:text-base">
+                    Memastikan tampilan web menyesuaikan ukuran layar perangkat.
+                </p>
+
+                <button type="button"
+                    class="mt-5 self-start rounded bg-red-500 px-4 py-2 text-white transition hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-400 focus:ring-offset-2">
+                    Detail
+                </button>
+
+            </article>
+
+            <!-- Card 3 -->
+            <article class="flex flex-col rounded-lg border-t-4 border-red-500 bg-white p-5 shadow-md sm:p-6">
+
+                <h3 class="mb-2 text-lg font-bold sm:text-xl">
+                    Responsive
+                </h3>
+
+                <p class="flex-1 break-words text-sm leading-relaxed text-gray-600 sm:text-base">
+                    Memastikan tampilan web menyesuaikan ukuran layar perangkat.
+                </p>
+
+                <button type="button"
+                    class="mt-5 self-start rounded bg-red-500 px-4 py-2 text-white transition hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-400 focus:ring-offset-2">
+                    Detail
+                </button>
+
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-10 bg-gray-800 px-4 py-6 text-center text-sm text-white sm:mt-12 sm:text-base">
+        <p>&copy; 2026 Latihan Web Development - Pertemuan 3</p>
+    </footer>
+
+</body>
+</html>

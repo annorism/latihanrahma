@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum JS & DOM - ARS University</title>
+    <style>
+        /* CSS Dasar */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            transition: background-color 0.4s, color 0.4s; /* Animasi perpindahan warna */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            text-align: center;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+            color: #333;
+            width: 300px;
+        }
+
+        /* Class khusus untuk Mode Gelap */
+        body.dark-mode {
+            background-color: #1a202c; /* Abu-abu sangat tua */
+            color: #f7fafc; /* Putih tulang */
+        }
+
+        body.dark-mode .card {
+            background-color: #2d3748; /* Abu-abu kartu */
+            color: #ffffff;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            background-color: #3182ce;
+            color: white;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        button:active {
+            transform: scale(0.95); /* Efek tombol tertekan */
+        }
+    </style>
+</head>  
+<body id="app-body">
+
+    <div class="card">
+        <h2 id="status-text">Mode Terang Aktif</h2>
+        <p>Klik tombol di bawah untuk mengubah tema tampilan secara dinamis.</p>
+        
+        <!-- Tombol Interaktif -->
+        <button id="theme-btn">Ubah ke Mode Gelap</button>
+    </div>
+ <script src="script.js"></script>
+</body>
+</html>
